@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atharv Fitness</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Montserrat',sans-serif;
+  background:#0a0a0a;
+  color:#eee;
+  line-height:1.6;
+}
+img{width:100%;display:block}
+a{text-decoration:none;color:inherit}
+section{padding:90px 8%}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  top:0;left:0;
+  width:100%;
+  height:80px;
+  background:#000;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 8%;
+  z-index:1000;
+}
+nav h1{
+  font-family:'Oswald';
+  letter-spacing:4px;
+  font-size:28px;
+}
+nav a{
+  margin-left:30px;
+  color:#aaa;
+  font-size:14px;
+  transition:.3s;
+}
+nav a:hover{color:#ff2b2b}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  padding-top:120px;
+  display:grid;
+  grid-template-columns:1fr 1.2fr;
+  gap:60px;
+  align-items:center;
+  background:
+  linear-gradient(to right,#000 55%,rgba(0,0,0,.4)),
+  url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80")
+  center/cover no-repeat;
+}
+.hero img{
+  width:320px;
+  height:320px;
+  border-radius:50%;
+  object-fit:cover;
+  border:6px solid #ff2b2b;
+  box-shadow:0 0 60px rgba(255,43,43,.6);
+}
+.hero h2{
+  font-family:'Oswald';
+  font-size:88px;
+  line-height:1.1;
+}
+.hero p{
+  margin:25px 0 35px;
+  max-width:500px;
+  color:#ccc;
+}
+.hero button{
+  padding:14px 46px;
+  background:linear-gradient(135deg,#ff2b2b,#ff7a18);
+  border:none;
+  font-weight:700;
+  cursor:pointer;
+  transition:.3s;
+}
+.hero button:hover{transform:scale(1.05)}
+
+/* ABOUT */
+.about{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+.about h3{
+  font-family:'Oswald';
+  font-size:54px;
+}
+.about p{margin-top:20px;color:#ccc}
+
+/* SERVICES */
+.services h2{
+  font-family:'Oswald';
+  font-size:60px;
+  text-align:center;
+  margin-bottom:60px;
+}
+.service-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:30px;
+}
+.service{
+  background:#111;
+  padding:40px;
+  border-radius:18px;
+  text-align:center;
+  transition:.3s;
+}
+.service:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 40px rgba(255,43,43,.3);
+}
+.service h4{margin-bottom:15px;font-size:22px}
+.service p{color:#aaa}
+
+/* WHY */
+.why{
+  display:grid;
+  grid-template-columns:1.1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+.why h3{
+  font-family:'Oswald';
+  font-size:54px;
+}
+.why ul{
+  margin-top:25px;
+}
+.why li{
+  margin-bottom:15px;
+  color:#ccc;
+}
+
+/* PLANS */
+.plans h2{
+  font-family:'Oswald';
+  font-size:60px;
+  text-align:center;
+  margin-bottom:60px;
+}
+.plan-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+}
+.plan{
+  background:#111;
+  padding:50px;
+  border-radius:20px;
+  text-align:center;
+  transition:.3s;
+}
+.plan:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 50px rgba(255,43,43,.4);
+}
+.plan h4{font-size:26px;margin-bottom:15px}
+.plan span{
+  font-size:42px;
+  font-weight:800;
+  color:#ff2b2b;
+}
+.plan p{margin:20px 0;color:#aaa}
+
+/* TESTIMONIALS */
+.testimonials h2{
+  font-family:'Oswald';
+  font-size:60px;
+  text-align:center;
+  margin-bottom:60px;
+}
+.test-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+.test{
+  background:#111;
+  padding:40px;
+  border-radius:18px;
+}
+.test p{color:#ccc;margin-bottom:15px}
+.test strong{color:#ff2b2b}
+
+/* CONTACT */
+.contact{
+  background:#111;
+  border-radius:30px;
+}
+.contact h2{
+  font-family:'Oswald';
+  font-size:60px;
+  text-align:center;
+  margin-bottom:40px;
+}
+form{
+  max-width:600px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+}
+input,textarea{
+  margin-bottom:15px;
+  padding:14px;
+  border:none;
+  border-radius:6px;
+}
+form button{
+  padding:14px;
+  background:#ff2b2b;
+  border:none;
+  font-weight:700;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  background:#000;
+  color:#777;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;text-align:center}
+  .hero img{margin:auto}
+  .about,.why{grid-template-columns:1fr}
+  .service-grid,.plan-grid,.test-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>ATHARV FITNESS</h1>
+  <div>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Plans</a>
+    <a href="#">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <img src="atharv.jpg" alt="Atharv">
+  <div>
+    <h2>Build Your<br>Best Body</h2>
+    <p>Train smarter. Push harder. Achieve the physique and mindset you deserve with elite-level fitness training.</p>
+    <button>JOIN NOW</button>
+  </div>
+</section>
+
+<section class="about">
+  <div>
+    <h3>Our Philosophy</h3>
+    <p>Fitness is discipline, consistency, and mental strength. At Atharv Fitness, we focus on real results through structured training, progressive overload, and mindset development.</p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1?auto=format&fit=crop&w=1200&q=80">
+</section>
+
+<section class="services">
+  <h2>Services</h2>
+  <div class="service-grid">
+    <div class="service"><h4>Workout</h4><p>Structured muscle-building routines.</p></div>
+    <div class="service"><h4>Cardio</h4><p>Endurance and fat-loss focused sessions.</p></div>
+    <div class="service"><h4>Strength</h4><p>Powerlifting and functional strength.</p></div>
+    <div class="service"><h4>Personal Training</h4><p>Customized 1-on-1 coaching.</p></div>
+  </div>
+</section>
+
+<section class="why">
+  <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=1200&q=80">
+  <div>
+    <h3>Why Choose Us</h3>
+    <ul>
+      <li>Professional coaching</li>
+      <li>Modern equipment</li>
+      <li>Proven training systems</li>
+      <li>Supportive community</li>
+    </ul>
+  </div>
+</section>
+
+<section class="plans">
+  <h2>Membership Plans</h2>
+  <div class="plan-grid">
+    <div class="plan"><h4>Basic</h4><span>₹999</span><p>Gym access</p></div>
+    <div class="plan"><h4>Pro</h4><span>₹1999</span><p>Gym + Cardio</p></div>
+    <div class="plan"><h4>Elite</h4><span>₹3499</span><p>All access + PT</p></div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <h2>Testimonials</h2>
+  <div class="test-grid">
+    <div class="test"><p>Best gym experience ever.</p><strong>— Member</strong></div>
+    <div class="test"><p>Serious training, real results.</p><strong>— Athlete</strong></div>
+    <div class="test"><p>Highly professional environment.</p><strong>— Client</strong></div>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Email">
+    <textarea rows="4" placeholder="Message"></textarea>
+    <button>Send Message</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 ATHARV FITNESS. All Rights Reserved.
+</footer>
+
+</body>
+</html>
